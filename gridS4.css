@@ -1,0 +1,222 @@
+* {
+    margin: 0px;
+    padding: 0;
+}
+
+html,
+body {
+    /* height: 100%; */
+}
+
+.grid * {
+    /* background-color: chocolate; */
+    /* color: blue; */
+
+    /* border: 2px solid black; */
+
+    text-align: center;
+
+}
+
+.grid {
+    display: grid;
+
+    grid-template-columns: 20% 60% 20%;
+    /* height: 100%; */
+
+}
+
+/*Шапка*/
+.box1 {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 2fr 8fr 1fr;
+    border: 2px solid black;
+    margin-bottom: 5px;
+    background-image: url("heder2.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #040114;
+    background-size: auto 100%;
+}
+
+.logoh {
+    display: grid;
+    justify-content: start;
+    align-items: start;
+    grid-column: 1;
+}
+
+.logo {}
+
+.telh {
+    display: grid;
+    grid-column: 2;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.tel {
+    font-size: 20px;
+    color: rgb(203, 195, 255);
+    text-shadow: 10px 5px 7px rgb(214, 212, 226);
+}
+
+.nazvah {
+    display: grid;
+    grid-column: 3;
+    justify-content: center;
+    align-items: center;
+    font-size: xx-large;
+}
+
+.nazva {
+    color: rgb(203, 195, 255);
+    text-shadow: 10px 4px 7px rgb(227, 30, 214);
+}
+
+.koshikh {
+    display: grid;
+    grid-column: 4;
+    justify-content: end;
+    align-items: center;
+}
+
+.koshik a {
+    font-size: 22px;
+    color: rgb(203, 195, 255);
+    text-shadow: 10px 4px 7px rgb(227, 30, 214);
+}
+
+/*меню*/
+.box2 {
+    display: grid;
+    grid-column: 1;
+    justify-content: start;
+    align-items: start;
+    width: 90%;
+    height: 50%;
+    /* border: 2px solid black; */
+}
+
+.melektrika {
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    padding: 5px 20px 5px 20px;
+    margin: 5px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-end-end-radius: 15px;
+    width: 100%;
+    font-size: 20px;
+}
+
+.menu {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-elektrika {
+    display: none;
+    position: absolute;
+    background-color: #000000;
+    color: #ffffff;
+    min-width: 300px;
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    border-end-end-radius: 30px;
+}
+
+.dropdown-elektrika a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px;
+    display: block;
+    font-size: x-large;
+    font-size: 20px;
+}
+
+.menu:hover .dropdown-elektrika {
+    display: block;
+    background-color: darkgray;
+}
+
+.menu:hover .melektrika {
+    background-color: dimgray;
+    color: #000000;
+}
+
+.menu:hover .dropdown-elektrika a {
+    color: #000000;
+}
+
+.dropdown-elektrika a:hover {
+    background-color: dimgray;
+}
+
+/*кнопка 2*/
+
+/*title*/
+.box3 {
+    grid-column: 2;
+
+}
+
+.reklam {
+    background-size: 100% 100%;
+}
+
+/*tovar*/
+.dox4 {
+    grid-column: 3;
+    grid-row: 2;
+}
+
+.tovar {
+    display: inline-grid;
+    grid-template-columns: auto auto;
+}
+
+.tovar img {
+    border: 2px solid black;
+}
+
+.tovar1 button {
+    margin: 5px;
+}
+
+/*tovar2*/
+
+.box5 {
+    grid-row: 3;
+}
+
+.tovar2 {
+    max-width: 300px;
+    max-height: 300px;
+}
+
+/**/
+.box6 {
+    grid-row: 3;
+}
+
+.box6 .tovar2 img {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.box7 {
+    grid-row: 3;
+}
+
+.box8 {
+    grid-row: 4;
+    grid-column: 1 / -1;
+    background-color: dimgray;
+    padding: 10px;
+}

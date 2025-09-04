@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="PushTovar.css">
+</head>
+
+<body>
+    <h2>➕ Додати товар</h2>
+    <label>Назва товару:</label>
+    <input type="text" id="nameInput" placeholder="Назва товару"><br>
+
+    <label>Ціна (без ПДВ):</label>
+    <input type="number" id="priceInput" placeholder="Ціна: "><br>
+
+    <button onclick="addProduct()">Додати товар</button>
+
+    <h2>📦 Список товарів</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Назва</th>
+                <th>Ціна без ПДВ</th>
+                <th>Ціна з ПДВ</th>
+            </tr>
+        </thead>
+        <tbody id="productList"></tbody>
+    </table>
+
+
+    <script src="PushTovar.js"></script>
+</body>
+
+</html>
